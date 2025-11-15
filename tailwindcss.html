@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100 flex min-h-screen">
+
+  <!-- SIDEBAR -->
+  <aside class="w-64 bg-gray-900 text-white flex flex-col">
+    <div class="p-4 text-2xl font-bold border-b border-gray-700">
+      Admin<span class="text-blue-500">LTE</span>
+    </div>
+    <div class="flex items-center gap-3 p-4 border-b border-gray-700">
+      <img src="https://i.pravatar.cc/40" alt="Perfil" class="rounded-full">
+      <div>
+        <p class="font-semibold">Vitor Dornelas</p>
+        <p class="text-green-400 text-sm">Online</p>
+      </div>
+    </div>
+    <nav class="flex-1 overflow-y-auto">
+      <ul class="space-y-1 p-2">
+        <li><a href="#" class="flex items-center gap-2 p-2 rounded hover:bg-gray-800"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7m-9 2v8"/></svg>Dashboard</a></li>
+        <li><a href="#" class="flex items-center gap-2 p-2 rounded hover:bg-gray-800"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17v-6a2 2 0 012-2h2a2 2 0 012 2v6"/></svg>Widgets</a></li>
+        <li><a href="#" class="flex items-center gap-2 p-2 rounded hover:bg-gray-800"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 3h18M9 3v18m6-18v18M3 9h18"/></svg>Charts</a></li>
+        <li><a href="#" class="flex items-center gap-2 p-2 rounded hover:bg-gray-800"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-3-3v6m9-9a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Forms</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <div class="flex-1 flex flex-col">
+    <!-- NAVBAR -->
+    <header class="flex items-center justify-between bg-white px-6 py-4 border-b border-gray-200">
+      <h1 class="text-xl font-semibold text-gray-700">Dashboard</h1>
+      <div class="flex items-center gap-4">
+        <button class="relative">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 17h5l-1.405-1.405M19 11a7.5 7.5 0 10-15 0 7.5 7.5 0 0015 0z"/></svg>
+        </button>
+        <img src="https://i.pravatar.cc/35" alt="perfil" class="rounded-full border">
+      </div>
+    </header>
+
+    <!-- DASHBOARD -->
+    <main class="p-6 space-y-6 overflow-y-auto">
+      
+      <!-- CARDS -->
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="bg-white p-4 rounded-xl shadow flex items-center justify-between">
+          <div>
+            <p class="text-gray-500">CPU Traffic</p>
+            <h2 class="text-2xl font-semibold">90%</h2>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 11V3m0 8a4 4 0 110 8 4 4 0 010-8z"/></svg>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow flex items-center justify-between">
+          <div>
+            <p class="text-gray-500">Likes</p>
+            <h2 class="text-2xl font-semibold">1,410</h2>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow flex items-center justify-between">
+          <div>
+            <p class="text-gray-500">Sales</p>
+            <h2 class="text-2xl font-semibold">760</h2>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 3h18M9 3v18m6-18v18M3 9h18"/></svg>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow flex items-center justify-between">
+          <div>
+            <p class="text-gray-500">New Members</p>
+            <h2 class="text-2xl font-semibold">2,000</h2>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5.121 17.804A4 4 0 116 9h12a4 4 0 010 8H6a4 4 0 01-.879-.196z"/></svg>
+        </div>
+      </div>
+
+      <!-- CHART -->
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-lg font-semibold mb-4 text-gray-700">Monthly Recap Report</h3>
+        <canvas id="recapChart" height="100"></canvas>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-lg font-semibold mb-4 text-gray-700">Goal Completion</h3>
+        <div class="space-y-3">
+          <div>
+            <p class="text-sm text-gray-600 mb-1">Add Products to Cart</p>
+            <div class="w-full bg-gray-200 rounded-full h-2.5">
+              <div class="bg-blue-500 h-2.5 rounded-full w-[80%]"></div>
+            </div>
+          </div>
+          <div>
+            <p class="text-sm text-gray-600 mb-1">Complete Purchase</p>
+            <div class="w-full bg-gray-200 rounded-full h-2.5">
+              <div class="bg-green-500 h-2.5 rounded-full w-[60%]"></div>
+            </div>
+          </div>
+          <div>
+            <p class="text-sm text-gray-600 mb-1">Visit Premium Page</p>
+            <div class="w-full bg-gray-200 rounded-full h-2.5">
+              <div class="bg-yellow-500 h-2.5 rounded-full w-[50%]"></div>
+            </div>
+          </div>
+          <div>
+            <p class="text-sm text-gray-600 mb-1">Send Inquiries</p>
+            <div class="w-full bg-gray-200 rounded-full h-2.5">
+              <div class="bg-orange-500 h-2.5 rounded-full w-[70%]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    const ctx = document.getElementById('recapChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'],
+        datasets: [{
+          label: 'Sales',
+          data: [30, 50, 40, 60, 80, 50, 90],
+          fill: true,
+          backgroundColor: 'rgba(59,130,246,0.2)',
+          borderColor: 'rgba(59,130,246,1)',
+          tension: 0.4
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false }
+        },
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
